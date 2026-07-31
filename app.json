@@ -5,6 +5,7 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
     "splash": {
       "backgroundColor": "#0B1220"
     },
@@ -17,7 +18,8 @@
     "android": {
       "package": "com.smartthtc.mobile",
       "adaptiveIcon": {
-        "backgroundColor": "#0B1220"
+        "backgroundColor": "#0B1220",
+        "foregroundImage": "./assets/icon.png"
       }
     },
     "web": {
@@ -27,6 +29,16 @@
       "eas": {
         "projectId": "4e6ac9b5-b34f-496a-8162-05d2bdd2c460"
       }
-    }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
   }
 }
