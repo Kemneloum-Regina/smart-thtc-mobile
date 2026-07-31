@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Smart-THTC",
+    "slug": "smart-thtc-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0B1220"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.smartthtc.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1220"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4e6ac9b5-b34f-496a-8162-05d2bdd2c460"
+      }
+    }
+  }
+}
